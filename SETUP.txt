@@ -1,0 +1,35 @@
+PROMETHEUS DISCORD BOT - QUICK SETUP
+=====================================
+
+REQUIREMENTS:
+- Python 3.8+ (python.org/downloads)
+- Lua 5.1+ (sourceforge.net/projects/luabinaries)
+
+DISCORD BOT SETUP:
+1. Go to discord.com/developers/applications
+2. Click "New Application" → Create
+3. Go to "Bot" tab → Click "Add Bot"
+4. Enable "MESSAGE CONTENT INTENT" (important!)
+5. Click "Reset Token" → Copy the token
+
+BOT CONFIGURATION:
+1. Open bot.py in notepad
+2. Find line 9: BOT_TOKEN = "YOUR_BOT_TOKEN_HERE"
+3. Replace with your token: BOT_TOKEN = "your_actual_token_here"
+4. Save and close
+
+INVITE BOT:
+1. Go to "OAuth2" → "URL Generator"
+2. Check: bot
+3. Check: Send Messages, Attach Files, Read Message History
+4. Copy URL and open in browser → Select server
+
+INSTALL & RUN:
+1. Open terminal in Prometheus folder
+2. Run: pip install discord.py
+3. Run: python bot.py
+4. Bot is ready!
+
+USAGE IN DISCORD:
+.obf print("Hello World")
+Then click a preset button (Weak/Medium/Strong/Minify)
